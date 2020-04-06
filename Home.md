@@ -3,7 +3,7 @@
 Интересная игра.
 
 ##
-*Завлекающая картинка*
+![]https://github.com/kruglovaliza/LR03/blob/master/homepage.jpg?raw=true
 ##
 
 Страница  |
